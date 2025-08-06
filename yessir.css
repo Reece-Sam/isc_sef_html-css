@@ -1,0 +1,24 @@
+p {
+    color: blueviolet;
+    font-size: 3rem
+}
+
+Form {
+    border: 5px solid black;
+    padding: 2rem;
+}
+
+label {
+    color: blueviolet
+}
+
+body {
+    background-image: url(./img/car.jpg);
+    background-size: cover;
+    color: white;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
